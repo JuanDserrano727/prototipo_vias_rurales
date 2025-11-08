@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prototipo Vías Rurales</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+<h1>Plataforma Comunitaria de Reporte de Vías</h1>
+</header>
+
+<section id="formulario">
+<h2>📍 Reportar vía dañada</h2>
+<form id="reporteForm">
+<input type="text" id="usuario" placeholder="Nombre del usuario" required />
+<input type="text" id="ubicacion" placeholder="Ubicación de la vía" required />
+<select id="tipoDanio">
+<option value="">Tipo de daño</option>
+<option value="Huecos">Huecos</option>
+<option value="Deslizamiento">Deslizamiento</option>
+<option value="Inundación">Inundación</option>
+</select>
+<textarea id="comentario" placeholder="Comentario adicional"></textarea>
+<button type="submit">Enviar reporte</button>
+</form>
+</section>
+
+<section id="reportes">
+<h2>📋 Reportes comunitarios</h2>
+<ul id="listaReportes"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
